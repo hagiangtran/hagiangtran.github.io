@@ -34,7 +34,15 @@ const PROJECTS = [
   {type:"motion", auto:true, file:"assets/media/motion-4.mp4", thumb:"assets/media/motion-4.jpg",
    title:{vi:"Motion 4", en:"Motion 4"}, note:{vi:"Motion graphics", en:"Motion graphics"}},
 
-  /* ---- SOCIAL (4 video thẩm mỹ ở đầu) ---- */
+  /* ---- SOCIAL (video thẩm mỹ mới nhất ở đầu) ---- */
+  {type:"social", file:"assets/media/tham-my-5.mp4", thumb:"assets/media/tham-my-5.jpg",
+   title:{vi:"Tạm biệt nếp nhăn cau mày", en:"Goodbye to frown lines"}, note:{vi:"Video thẩm mỹ · 0:22", en:"Aesthetic clinic video · 0:22"}},
+  {type:"social", file:"assets/media/quiz-1.mp4", thumb:"assets/media/quiz-1.jpg",
+   title:{vi:"Quiz thẩm mỹ: mắt thâm, mắt trũng", en:"Aesthetic quiz: dark circles & hollow eyes"}, note:{vi:"Video quiz · 1:35", en:"Quiz video · 1:35"}},
+  {type:"social", file:"assets/media/tham-my-6.mp4", thumb:"assets/media/tham-my-6.jpg",
+   title:{vi:"Da nổi mụn mủ hàng loạt", en:"Sudden pustule breakouts"}, note:{vi:"Video thẩm mỹ · 0:22", en:"Aesthetic clinic video · 0:22"}},
+  {type:"social", file:"assets/media/tham-my-7.mp4", thumb:"assets/media/tham-my-7.jpg",
+   title:{vi:"Khởi đầu mới cho làn da vảy nến", en:"A fresh start for psoriasis skin"}, note:{vi:"Video thẩm mỹ · 0:20", en:"Aesthetic clinic video · 0:20"}},
   {type:"social", file:"assets/media/tham-my-1.mp4", thumb:"assets/media/tham-my-1.jpg",
    title:{vi:"Lấy lại vẻ ngoài trẻ trung", en:"Regain a youthful look"}, note:{vi:"Video thẩm mỹ · 1:07", en:"Aesthetic clinic video · 1:07"}},
   {type:"social", file:"assets/media/tham-my-2.mp4", thumb:"assets/media/tham-my-2.jpg",
