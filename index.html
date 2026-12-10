@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
-<script src="data.js?v=20261210c"></script>
+<script src="data.js?v=20261210d"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <style>
 :root{
@@ -89,7 +89,7 @@ nav.open #burger span:last-child{transform:translateY(-3.25px) rotate(-45deg)}
 .sec{position:relative;padding:clamp(90px,12vw,170px) 0;overflow-x:hidden;overflow-x:clip}
 .reveal{opacity:0;transform:translateY(46px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
 .reveal.vis{opacity:1;transform:none}
-.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
 
 /* ===== 1. hero ===== */
 .hero{position:relative;height:100vh;height:100svh;min-height:620px}
@@ -206,16 +206,16 @@ h1 span{display:block}
 .flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .flow span{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:100px;background:rgba(255,255,255,.07);border:1px solid var(--line);font-size:.8rem}
 .flow span b{font-weight:500;color:var(--cyan)}
-.stair{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px;align-items:start}
-.stair a:nth-child(2){margin-top:70px}.stair a:nth-child(3){margin-top:140px}.stair a:nth-child(4){margin-top:210px}
-.aic{display:flex;flex-direction:column;padding:22px;border-radius:var(--r);background:linear-gradient(170deg,rgba(32,20,110,.75),rgba(11,6,40,.7));border:1px solid rgba(140,110,255,.3);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:transform .5s var(--ease),border-color .3s}
+.stair{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:56px;align-items:start}
+.stair a:nth-child(2){margin-top:52px}.stair a:nth-child(3){margin-top:104px}.stair a:nth-child(4){margin-top:156px}.stair a:nth-child(5){margin-top:208px}
+.aic{display:flex;flex-direction:column;padding:18px;border-radius:22px;background:linear-gradient(170deg,rgba(32,20,110,.75),rgba(11,6,40,.7));border:1px solid rgba(140,110,255,.3);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:transform .5s var(--ease),border-color .3s}
 .aic:hover{transform:translateY(-8px);border-color:rgba(0,240,255,.5)}
-.aic .tg{align-self:flex-start;padding:5px 10px;border-radius:7px;background:rgba(0,240,255,.12);border:1px solid rgba(0,240,255,.35);color:var(--cyan);font-size:.7rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
-.aic h3{font-weight:400;font-size:1.45rem;line-height:1.2;letter-spacing:-.02em;margin:14px 0 10px}
-.aic p{font-size:.86rem;color:rgba(255,255,255,.75)}
-.aic .mt{display:flex;align-items:baseline;gap:10px;margin:18px 0 14px;padding-top:16px;border-top:1px solid var(--line)}
-.aic .mt b{font-weight:300;font-size:2.6rem;line-height:1;letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.aic .mt span{font-size:.78rem;color:var(--t2);line-height:1.3}
+.aic .tg{align-self:flex-start;padding:5px 10px;border-radius:7px;background:rgba(0,240,255,.12);border:1px solid rgba(0,240,255,.35);color:var(--cyan);font-size:.66rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
+.aic h3{font-weight:400;font-size:1.25rem;line-height:1.22;letter-spacing:-.02em;margin:13px 0 9px}
+.aic p{font-size:.82rem;color:rgba(255,255,255,.75);line-height:1.55}
+.aic .mt{display:flex;align-items:baseline;gap:9px;margin:16px 0 13px;padding-top:14px;border-top:1px solid var(--line)}
+.aic .mt b{font-weight:300;font-size:2.3rem;line-height:1;letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.aic .mt span{font-size:.75rem;color:var(--t2);line-height:1.3}
 .tech{display:flex;flex-wrap:wrap;gap:5px}
 .tech span{padding:3px 9px;border-radius:100px;background:rgba(255,255,255,.08);font-size:.7rem;color:rgba(255,255,255,.8)}
 .aic .lk{display:flex;align-items:center;gap:6px;margin-top:18px;font-size:.84rem;font-weight:500;color:#fff}
@@ -290,8 +290,8 @@ dialog .cap{padding:12px 10px 6px;font-size:.9rem;color:var(--t2)}
 dialog .cap a{color:var(--cyan)}
 dialog .x{position:absolute;right:0;top:-54px;height:44px;padding:0 18px;border-radius:100px;background:#fff;color:var(--ink);font-weight:500;font-size:.86rem}
 
-@media(max-width:1120px){.chs{grid-template-columns:repeat(2,1fr)}.chc{min-height:400px}
- .stair{grid-template-columns:repeat(2,1fr)}.stair a:nth-child(n){margin-top:0}.stair a:nth-child(even){margin-top:60px}}
+@media(max-width:1200px){.stair{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.stair a:nth-child(n){margin-top:0}.stair a:nth-child(3n+2){margin-top:46px}.stair a:nth-child(3n){margin-top:92px}}
+@media(max-width:1120px){.chs{grid-template-columns:repeat(2,1fr)}.chc{min-height:400px}}
 @media(max-width:1180px){
  .grid.pt{grid-template-columns:repeat(4,1fr)}
  .aib span{display:none}.aib{padding:0 14px}
@@ -540,7 +540,7 @@ const X={
   topLbl:"Video cao nhất mình làm",views:"lượt xem",openCh:"Xem video trên kênh",
   workT:"Sản phẩm <em>đã thực hiện</em>",workNote:"Một phần sản phẩm chọn lọc. Còn nhiều dự án khác mình chưa đưa lên đây, liên hệ để xem thêm.",showMore:"Xem thêm {n} sản phẩm",showLess:"Thu gọn",
   aiT:"Editor biết <em>tự xây công cụ AI</em>",
-  aiIntro:"Ngoài dựng video, mình tự xây công cụ AI để bỏ bớt những việc lặp lại trong hậu kỳ, từ cắt voice theo kịch bản tới làm phim AI. Bốn dự án dưới đây chỉ là phần tiêu biểu; toàn bộ dự án, ảnh chụp và file tải về nằm ở Portfolio AI Builder.",
+  aiIntro:"Ngoài dựng video, mình tự xây công cụ AI để bỏ bớt những việc lặp lại trong công việc, từ cắt voice theo kịch bản, làm phim AI tới dịch trực tiếp tin nhắn khách quốc tế. Năm dự án dưới đây chỉ là phần tiêu biểu trong nhiều script và công cụ mình dùng hằng ngày; toàn bộ ảnh chụp và file tải về nằm ở Portfolio AI Builder.",
   aiOpen:"Mở Portfolio AI Builder",aiMore:"Xem chi tiết",
   flow:["Tìm điểm nghẽn","Mô tả bài toán","Chạy trên việc thật","Tối ưu tới khi dùng hằng ngày"],
   contactT:"Cùng làm <em>video tiếp theo</em> nhé",
@@ -558,7 +558,7 @@ const X={
   topLbl:"My top video on this channel",views:"views",openCh:"Watch videos on the channel",
   workT:"Selected <em>work</em>",workNote:"A selection of my work. There are many more projects not shown here — get in touch to see more.",showMore:"Show {n} more",showLess:"Show less",
   aiT:"An editor who <em>builds his own AI tools</em>",
-  aiIntro:"Beyond editing, I build AI tools that remove repetitive post-production work, from cutting voice-overs by script to making AI films. The four below are highlights; every project, screenshot and download lives in my AI Builder portfolio.",
+  aiIntro:"Beyond editing, I build AI tools that remove repetitive daily work, from cutting voice-overs by script and making AI films to translating client chats inline. The five below are highlights from many scripts and tools I use every day; full screenshots and downloads live in my AI Builder portfolio.",
   aiOpen:"Open the AI Builder portfolio",aiMore:"See details",
   flow:["Find the bottleneck","Describe the problem","Run it on real work","Refine until it's daily use"],
   contactT:"Let's make <em>your next video</em>",
@@ -576,7 +576,7 @@ addEventListener('resize',()=>{const c=cols(true)+'-'+cols(false);if(c!==lastCol
 const REEL=['trans-motion','logo-motion','girl','motion-3','motion-1','mootion-2'];
 const STEPV=['logo-motion','trans-motion','motion-1'];
 const TOOLS1=['Adobe Premiere Pro','After Effects','Photoshop','Illustrator','CapCut','Motion graphics','Logo animation','Color grading','Sound design'];
-const TOOLS2=['Whisper','ComfyUI','Wan2.2','Real-ESRGAN','ExtendScript','Adobe CEP','Python','AI Agent','Flutter','Supabase'];
+const TOOLS2=['Whisper','ComfyUI','Wan2.2','Real-ESRGAN','Gemini API','DramaClaw','ExtendScript','Adobe CEP','Chrome MV3','Python','AI Agent','Flutter','Supabase'];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const isGif=f=>/\.gif$/i.test(f);

@@ -319,18 +319,21 @@ const CHANNELS = [
 /* 2b) DỰ ÁN AI (tóm tắt từ Portfolio AI: https://hagiangtran.github.io/ai-portfolio/) */
 const AI_URL = "https://hagiangtran.github.io/ai-portfolio/";
 const AIP = [
-  {tag:{vi:"Extension Premiere Pro", en:"Premiere Pro extension"}, title:{vi:"Bộ extension tự động hóa Premiere", en:"Premiere automation extensions"},
-   desc:{vi:"Voice Cutter dùng Whisper khớp từng câu kịch bản với đoạn voice, cắt khoảng lặng và tạo sẵn subclip. Footage Replacer, Auto Replace thay hàng trăm footage chỉ trong vài cú bấm.", en:"Voice Cutter uses Whisper to match each script line to the voice-over, trim silences and create subclips. Footage Replacer and Auto Replace swap hundreds of clips in a few clicks."},
+  {tag:{vi:"Extension Premiere Pro", en:"Premiere Pro extension"}, title:{vi:"Bộ 4 extension tự động hóa Premiere", en:"Premiere automation extension suite"},
+   desc:{vi:"Voice Cutter dùng Whisper khớp từng câu kịch bản với voice, cắt khoảng lặng tạo subclip; kèm Footage Replacer, Auto Replace và Align & Distribute.", en:"Voice Cutter uses Whisper to align script lines to voice-overs and create subclips, alongside Footage Replacer, Auto Replace and Align & Distribute."},
    metric:"60%+", mlabel:{vi:"thời gian dựng được rút ngắn", en:"less editing time"}, tech:["Adobe CEP","ExtendScript","Whisper","Python"]},
-  {tag:{vi:"Pipeline AI", en:"AI pipeline"}, title:{vi:"Pipeline làm phim AI từ một kịch bản", en:"AI film pipeline from one script"},
-   desc:{vi:"AI tách kịch bản thành nhân vật, bối cảnh, đạo cụ; ComfyUI tạo ảnh neo để nhân vật không đổi mặt giữa các cảnh; Wan2.2 chạy local sinh video, thêm TTS và nhạc thành bản 1080p.", en:"AI breaks the script into characters, sets and props; ComfyUI anchor images keep faces consistent; Wan2.2 runs locally to generate shots, then TTS and music make a 1080p cut."},
-   metric:"6", mlabel:{vi:"giai đoạn từ kịch bản đến bản dựng", en:"stages from script to final cut"}, tech:["ComfyUI","Wan2.2","TTS","AI Agent"]},
+  {tag:{vi:"Pipeline AI", en:"AI pipeline"}, title:{vi:"Pipeline làm phim AI trên DramaClaw", en:"AI film pipeline on DramaClaw"},
+   desc:{vi:"AI tách kịch bản thành nhân vật, bối cảnh, đạo cụ; ComfyUI tạo ảnh neo giữ mặt nhất quán; Wan2.2 sinh video local, ghép TTS và nhạc thành bản 1080p.", en:"AI breaks scripts into characters, sets and props; ComfyUI anchors keep faces consistent; Wan2.2 generates shots locally with TTS and music in 1080p."},
+   metric:"6", mlabel:{vi:"giai đoạn từ kịch bản đến bản dựng", en:"stages from script to final cut"}, tech:["DramaClaw","ComfyUI","Wan2.2","TTS","AI Agent"]},
   {tag:{vi:"App desktop", en:"Desktop app"}, title:{vi:"Local AI Upscaler ảnh & video 2K/4K", en:"Local AI Upscaler for 2K/4K"},
    desc:{vi:"Upscale footage cũ và ảnh AI bằng Real-ESRGAN chạy offline trên GPU, không tốn phí cloud. Video được chia từng đợt 200 frame rồi ghép lại bằng ffmpeg.", en:"Upscales old footage and AI images with Real-ESRGAN running offline on the GPU, with no cloud fees. Videos are processed in 200-frame batches and re-joined with ffmpeg."},
-   metric:"16", mlabel:{vi:"ảnh xử lý cùng lúc", en:"images processed at once"}, tech:["Python","Real-ESRGAN","ffmpeg"]},
+   metric:"16", mlabel:{vi:"ảnh xử lý cùng lúc", en:"images processed at once"}, tech:["Python","CustomTkinter","Real-ESRGAN","ffmpeg"]},
   {tag:{vi:"Đang phát triển", en:"In progress"}, title:{vi:"App phim ngắn dọc full-stack", en:"Full-stack vertical drama app"},
    desc:{vi:"App Flutter xem phim dọc, mở khóa tập bằng xu, quảng cáo hoặc VIP; backend Supabase và trang admin Next.js để đăng nhiều tập cùng lúc.", en:"A Flutter app for vertical dramas with coin, ad or VIP unlocks, a Supabase backend and a Next.js admin to publish many episodes at once."},
-   metric:"3", mlabel:{vi:"phần: mobile, backend, admin", en:"parts: mobile, backend, admin"}, tech:["Flutter","Supabase","Next.js"]}
+   metric:"3", mlabel:{vi:"phần: mobile, backend, admin", en:"parts: mobile, backend, admin"}, tech:["Flutter","Supabase","Next.js 14","TypeScript"]},
+  {tag:{vi:"App & Extension", en:"App & extension"}, title:{vi:"TeleTrans: dịch trực tiếp trên Telegram", en:"TeleTrans: inline Telegram translator"},
+   desc:{vi:"Đính bản dịch ngay dưới từng tin nhắn bằng Google Translate & Gemini AI nhớ ngữ cảnh 6 câu thoại; bấm Alt+T dịch tiếng Việt ngay trong ô chat.", en:"Shows translations right under each message using Google Translate & context-aware Gemini AI, plus Alt+T in-place outgoing translation."},
+   metric:"2", mlabel:{vi:"chế độ: app Windows & extension", en:"modes: Windows app & extension"}, tech:["Python","PyWebView","Chrome MV3","Gemini API"]}
 ];
 
 /* 3) NỘI DUNG SONG NGỮ */
