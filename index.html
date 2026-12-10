@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
-<script src="data.js?v=20261207c"></script>
+<script src="data.js?v=20261210"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <style>
 :root{
@@ -566,7 +566,7 @@ const X={
          ["Edit, motion & effects","Cut the rhythm, build motion graphics, kinetic type and transitions in Premiere Pro and After Effects."],
          ["Polish & deliver","Grade colour, mix sound and export in the right format for every platform. Repetitive steps are automated with AI tools I wrote myself."]]}
 };
-const ORDER=['social','motion','youtube','mobile','shortdrama'];
+const ORDER=['social','motion','aivideo','youtube','mobile','shortdrama'];
 const PORTRAIT={social:1,mobile:1,shortdrama:1};
 /* số thẻ hiện ở "Tất cả" = 1 hàng video dọc / 2 hàng video ngang, khớp với số cột của lưới (xem @media) */
 const cols=pt=>{const w=innerWidth;return pt?(w>1180?5:w>1000?4:w>560?3:2):(w>1000?3:w>560?2:1)};
@@ -610,7 +610,7 @@ function render(){
   const shown=cut?g.slice(0,lim):g;
   const note=L[lang][k+'Note']?`<small class="gh-note">* ${esc(L[lang][k+'Note'])}</small>`:'';
   const btn=filter==='all'&&g.length>lim?`<div class="more"><button type="button" data-more="${k}" aria-expanded="${!!open[k]}">${open[k]?T('showLess'):T('showMore').replace('{n}',g.length-lim)}${down}</button></div>`:'';
-  return `<div class="grp" data-k="${k}"><div class="gh"><h3>${T(k)}</h3><span class="n">${String(g.length).padStart(2,'0')}</span>${note}</div><div class="grid${pt?' pt':''}">${shown.map(card).join('')}</div>${btn}</div>`;
+  return `<div class="grp" data-k="${k}"><div class="gh"><h3>${T(k)}</h3><span class="n">${String(g.length).padStart(2,'0')}</span>${note}</div><div class="grid${pt?' pt':''}">${shown.map((p,idx)=>card(p,idx,pt)).join('')}</div>${btn}</div>`;
  }).join('')||`<div class="empty">${T('empty')}</div>`;
  $('#flow').innerHTML=X[lang].flow.map((f,i)=>`<span><b>0${i+1}</b>${f}</span>`).join('');
  $('#stair').innerHTML=AIP.map((a,i)=>`<a class="aic reveal d${i}" href="${AI_URL}" target="_blank" rel="noopener"><span class="tg">${esc(a.tag[lang])}</span><h3>${esc(a.title[lang])}</h3><p>${esc(a.desc[lang])}</p><div class="mt"><b>${esc(a.metric)}</b><span>${esc(a.mlabel[lang])}</span></div><div class="tech">${a.tech.map(t=>`<span>${esc(t)}</span>`).join('')}</div><span class="lk">${T('aiMore')}${ext}</span></a>`).join('');
@@ -627,25 +627,30 @@ function fillMarq(){$$('.mt-in').forEach(el=>{
  el.style.animationDuration=(one*n/(el.closest('.rev')?48:55)).toFixed(1)+'s'})}
 let mqW=innerWidth;addEventListener('resize',()=>{if(Math.abs(innerWidth-mqW)>40){mqW=innerWidth;render()}});
 document.fonts&&document.fonts.ready.then(()=>render());
-function card(p){
- const i=PROJECTS.indexOf(p);
+function card(p,idx=0,pt=false){
+ const i=PROJECTS.indexOf(p),r=p.ratio||ratios[i],box=pt?9/16:16/10,ct=r&&(r/box>1.3||r/box<.77);
+ if(r)ratios[i]=r;
  let m;
  if(p.type==='youtube')m=`<img loading="lazy" src="${p.thumb||`https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg`}" alt=""><span class="pl"></span>`;
  else if(isGif(p.file))m=`<img loading="lazy" src="${p.thumb||p.file}" alt="">`;
- else m=`<video muted loop playsinline preload="${p.auto||p.thumb?'none':'metadata'}"${p.auto?'data-auto':''} ${p.thumb?`poster="${p.thumb}"`:''} src="${p.file}${p.thumb?'':'#t=0.1'}"></video>${p.auto?'':'<span class="pl"></span>'}`;
- return `<button type="button" class="card${p.type==='youtube'&&!p.thumb?' yt':''}" data-p="${i}" aria-label="${esc(p.title[lang])}"><div class="media">${m}</div><div class="meta"><small>${T(p.type)}</small><h4>${esc(p.title[lang])}</h4><p>${esc(p.note[lang])}</p></div></button>`;
+ else if(p.auto)m=`<video muted loop playsinline preload="none" data-auto ${p.thumb?(idx<12?`poster="${p.thumb}"`:`data-poster="${p.thumb}"`):''} data-src="${p.file}"></video>`;
+ else m=`<video muted loop playsinline preload="${p.thumb?'none':'metadata'}" ${p.thumb?`poster="${p.thumb}"`:''} src="${p.file}${p.thumb?'':'#t=0.1'}"></video><span class="pl"></span>`;
+ return `<button type="button" class="card${p.type==='youtube'&&!p.thumb?' yt':''}${ct?' ct':''}" data-p="${i}" aria-label="${esc(p.title[lang])}"><div class="media">${m}</div><div class="meta"><small>${T(p.type)}</small><h4>${esc(p.title[lang])}</h4><p>${esc(p.note[lang])}</p></div></button>`;
 }
 
 /* Tự nhận khung hình: video nào lệch nhiều so với khung thì hiện trọn (contain) */
 function fit(i,w,h){ratios[i]=w/h;const c=$(`.card[data-p="${i}"]`);if(c){const pt=c.closest('.grid').classList.contains('pt'),box=pt?9/16:16/10,r=ratios[i];c.classList.toggle('ct',r/box>1.3||r/box<.77)}}
-const vio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)en.target.play().catch(()=>{});else en.target.pause()}),{threshold:.4});
+const pio=new IntersectionObserver(es=>es.forEach(en=>{const v=en.target;if(en.isIntersecting){if(v.dataset.poster){v.poster=v.dataset.poster;delete v.dataset.poster}}else if(v.dataset.src&&v.hasAttribute('src')){v.pause();v.removeAttribute('src');v.load()}}),{rootMargin:'900px 0px'});
+const vio=new IntersectionObserver(es=>es.forEach(en=>{const v=en.target;if(en.isIntersecting){if(v.dataset.poster){v.poster=v.dataset.poster;delete v.dataset.poster}if(v.dataset.src&&!v.hasAttribute('src'))v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
 function layout(){
+ pio.disconnect();vio.disconnect();
  $$('.card').forEach(c=>{
   const i=+c.dataset.p,p=PROJECTS[i];
   if(ratios[i]){fit(i,ratios[i],1);return}
   if(p.thumb){const im=new Image();im.onload=()=>fit(i,im.naturalWidth,im.naturalHeight);im.src=p.thumb}
   else{const v=c.querySelector('video');if(v)v.addEventListener('loadedmetadata',()=>fit(i,v.videoWidth,v.videoHeight),{once:true})}
  });
+ $$('video[data-poster],video[data-src]').forEach(v=>pio.observe(v));
  if(!calm)$$('video[data-auto]').forEach(v=>vio.observe(v));
 }
 
