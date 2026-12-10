@@ -13,6 +13,10 @@ const DEFAULT_THEME = "cream";
    ===================================================================== */
 const PROJECTS = [
   /* ---- AI VIDEO (auto:true = tự phát lặp khi cuộn tới) ---- */
+  {type:"aivideo", auto:true, ratio:0.5625, file:"assets/media/indo-01.mp4", thumb:"assets/media/indo-01.jpg",
+   title:{vi:"Tư vấn chuyên khoa 1-1 — Thẩm mỹ Indonesia", en:"1-on-1 specialist consultation — Indonesia clinic"}, note:{vi:"AI Video thẩm mỹ · 0:18", en:"Aesthetic clinic AI video · 0:18"}},
+  {type:"aivideo", auto:true, ratio:0.5625, file:"assets/media/indo-02.mp4", thumb:"assets/media/indo-02.jpg",
+   title:{vi:"Pantun Jenaka — Thẩm mỹ Indonesia", en:"Pantun Jenaka — Indonesia clinic promo"}, note:{vi:"AI Video thẩm mỹ · 0:08", en:"Aesthetic clinic AI video · 0:08"}},
   {type:"aivideo", auto:true, ratio:0.5625, file:"assets/media/pm-01.mp4", thumb:"assets/media/pm-01.jpg",
    title:{vi:"MINUTA — App ghi biên bản họp AI", en:"MINUTA — AI meeting-minutes app"}, note:{vi:"Motion quảng cáo · 0:30", en:"Promo motion · 0:30"}},
   {type:"aivideo", auto:true, ratio:0.5625, file:"assets/media/pm-02.mp4", thumb:"assets/media/pm-02.jpg",
@@ -338,7 +342,8 @@ const L = {
   all:"Tất cả", social:"Social", motion:"Motion", aivideo:"AI Video", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", shortdrama:"Short Drama", shortdramaNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", empty:"Chưa có sản phẩm nào trong mục này.",
   watch:"Xem kênh", close:"Đóng ✕",
   exp:[
-   ["Goda Media","9/2023 – 11/2026","Xử lý hình ảnh, video cho sản phẩm YouTube Mỹ."],
+   ["Công ty TNHH Giải pháp Truyền thông DTH","10/2026 – 12/2026","Chịu trách nhiệm sản xuất các video về thẩm mỹ thị trường Indonesia (video social, motion graphics, AI video)."],
+   ["Goda Media","9/2023 – 10/2026","Xử lý hình ảnh, video cho sản phẩm YouTube Mỹ."],
    ["TNHH Chính Phát","6/2023 – 8/2023","Quay và dựng video về sản phẩm Vali du lịch."],
    ["Box Studio","4/2022 – 10/2022","Chỉnh sửa video game cho đội tuyển thi đấu PUBG Mobile toàn quốc."],
    ["Nhô Photo","9/2021 – 3/2022","Chỉnh sửa video, hình ảnh về du lịch, bất động sản."],
@@ -358,7 +363,8 @@ const L = {
   all:"All", social:"Social", motion:"Motion", aivideo:"AI Video", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"For personal use only", shortdrama:"Short Drama", shortdramaNote:"For personal use only", empty:"Nothing in this category yet.",
   watch:"Visit channel", close:"Close ✕",
   exp:[
-   ["Goda Media","9/2023 – 11/2026","Image and video processing for US YouTube products."],
+   ["DTH Media Solutions Co., Ltd.","10/2026 – 12/2026","Produced aesthetic clinic videos for the Indonesian market (social videos, motion graphics, AI videos)."],
+   ["Goda Media","9/2023 – 10/2026","Image and video processing for US YouTube products."],
    ["Chính Phát Co., Ltd.","6/2023 – 8/2023","Filmed and edited videos for travel suitcase products."],
    ["Box Studio","4/2022 – 10/2022","Edited gameplay videos for a national PUBG Mobile esports team."],
    ["Nhô Photo","9/2021 – 3/2022","Edited travel and real estate videos and photos."],
