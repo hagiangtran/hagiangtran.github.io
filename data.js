@@ -342,7 +342,7 @@ const L = {
   all:"Tất cả", social:"Social", motion:"Motion", aivideo:"AI Video", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", shortdrama:"Short Drama", shortdramaNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", empty:"Chưa có sản phẩm nào trong mục này.",
   watch:"Xem kênh", close:"Đóng ✕",
   exp:[
-   ["Công ty TNHH Giải pháp Truyền thông DTH","10/2026 – 12/2026","Chịu trách nhiệm sản xuất các video về thẩm mỹ thị trường Indonesia (video social, motion graphics, AI video)."],
+   ["Truyền thông DTH","10/2026 – 12/2026","Sản xuất video thẩm mỹ Indonesia (social, motion, AI)."],
    ["Goda Media","9/2023 – 10/2026","Xử lý hình ảnh, video cho sản phẩm YouTube Mỹ."],
    ["TNHH Chính Phát","6/2023 – 8/2023","Quay và dựng video về sản phẩm Vali du lịch."],
    ["Box Studio","4/2022 – 10/2022","Chỉnh sửa video game cho đội tuyển thi đấu PUBG Mobile toàn quốc."],
@@ -363,7 +363,7 @@ const L = {
   all:"All", social:"Social", motion:"Motion", aivideo:"AI Video", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"For personal use only", shortdrama:"Short Drama", shortdramaNote:"For personal use only", empty:"Nothing in this category yet.",
   watch:"Visit channel", close:"Close ✕",
   exp:[
-   ["DTH Media Solutions Co., Ltd.","10/2026 – 12/2026","Produced aesthetic clinic videos for the Indonesian market (social videos, motion graphics, AI videos)."],
+   ["DTH Media","10/2026 – 12/2026","Produced Indonesia aesthetic videos (social, motion, AI)."],
    ["Goda Media","9/2023 – 10/2026","Image and video processing for US YouTube products."],
    ["Chính Phát Co., Ltd.","6/2023 – 8/2023","Filmed and edited videos for travel suitcase products."],
    ["Box Studio","4/2022 – 10/2022","Edited gameplay videos for a national PUBG Mobile esports team."],
