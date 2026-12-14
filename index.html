@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
-<script src="data.js?v=20261214"></script>
+<script src="data.js?v=20261214b"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <style>
 :root{
@@ -232,9 +232,9 @@ h1 span{display:block}
 /* ===== 9. kinh nghiệm ===== */
 .xp{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,3vw,40px);align-items:start;margin-top:44px}
 .xplist{padding:8px 28px;border-radius:var(--r);background:rgba(11,6,40,.55);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-.ex{display:grid;grid-template-columns:150px 1fr;gap:4px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.ex{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:6px 22px;padding:20px 0;border-top:1px solid var(--line)}
 .ex:first-child{border-top:0}
-.ex .d{align-self:start;justify-self:start;padding:5px 11px;border-radius:100px;background:rgba(83,40,255,.22);border:1px solid rgba(120,90,255,.4);font-size:.74rem;color:#e0d8ff;white-space:nowrap}
+.ex .d{justify-self:start;padding:5px 11px;border-radius:100px;background:rgba(83,40,255,.22);border:1px solid rgba(120,90,255,.4);font-size:.74rem;color:#e0d8ff;white-space:nowrap}
 .ex h3{font-weight:400;font-size:clamp(1.25rem,2vw,1.6rem);letter-spacing:-.02em;line-height:1.2}
 .ex p{color:var(--t2);font-size:.9rem;margin-top:3px}
 .skbox{position:sticky;top:110px;padding:28px;border-radius:var(--r);background:linear-gradient(170deg,rgba(83,40,255,.4),rgba(11,6,40,.6));border:1px solid rgba(140,110,255,.3);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
@@ -615,7 +615,7 @@ function render(){
  $('#flow').innerHTML=X[lang].flow.map((f,i)=>`<span><b>0${i+1}</b>${f}</span>`).join('');
  $('#stair').innerHTML=AIP.map((a,i)=>`<a class="aic reveal d${i}" href="${AI_URL}" target="_blank" rel="noopener"><span class="tg">${esc(a.tag[lang])}</span><h3>${esc(a.title[lang])}</h3><p>${esc(a.desc[lang])}</p><div class="mt"><b>${esc(a.metric)}</b><span>${esc(a.mlabel[lang])}</span></div><div class="tech">${a.tech.map(t=>`<span>${esc(t)}</span>`).join('')}</div><span class="lk">${T('aiMore')}${ext}</span></a>`).join('');
  $('#mq1').innerHTML=TOOLS1.map(t=>`<span>${t}</span>`).join('');$('#mq2').innerHTML=TOOLS2.map(t=>`<span>${t}</span>`).join('');fillMarq();
- $('#exp').innerHTML=L[lang].exp.map(e=>`<div class="ex"><div class="d">${esc(e[1])}</div><div><h3>${esc(e[0])}</h3><p>${esc(e[2])}</p></div></div>`).join('');
+ $('#exp').innerHTML=L[lang].exp.map(e=>`<div class="ex"><div class="d">${esc(e[1])}</div><div><h3>${esc(e[0])}</h3>${e[2]?`<p>${esc(e[2])}</p>`:''}</div></div>`).join('');
  $('#skills').innerHTML=SKILLS.map(s=>`<div><b>${esc(s[0])}</b><i style="--w:${s[1]}%"></i></div>`).join('');
  layout();watch();
 }

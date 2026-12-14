@@ -13,6 +13,10 @@ const DEFAULT_THEME = "cream";
    ===================================================================== */
 const PROJECTS = [
   /* ---- AI VIDEO ADS (video tạo bằng AI phục vụ chạy quảng cáo) ---- */
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-14.mp4", thumb:"assets/media/ads-14.jpg",
+   title:{vi:"Bánh sữa tươi Cobovamilk — KB 1", en:"Cobovamilk fresh milk cake — Ad 1"}, note:{vi:"AI Video Ads · 0:38", en:"AI Video Ads · 0:38"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-15.mp4", thumb:"assets/media/ads-15.jpg",
+   title:{vi:"Bánh sữa tươi Cobovamilk — KB 2", en:"Cobovamilk fresh milk cake — Ad 2"}, note:{vi:"AI Video Ads · 0:41", en:"AI Video Ads · 0:41"}},
   {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-01.mp4", thumb:"assets/media/ads-01.jpg",
    title:{vi:"Bộ bảo hộ lao động chỉ vàng — KB 1", en:"Gold-stitched workwear suit — Ad 1"}, note:{vi:"AI Video Ads · 0:28", en:"AI Video Ads · 0:28"}},
   {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-02.mp4", thumb:"assets/media/ads-02.jpg",
@@ -373,12 +377,12 @@ const L = {
   all:"Tất cả", social:"Social", motion:"Motion", aivideo:"AI Video", aivideoads:"AI Video ADS", aivideoadsNote:"Video tạo bằng AI phục vụ chạy quảng cáo", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", shortdrama:"Short Drama", shortdramaNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", empty:"Chưa có sản phẩm nào trong mục này.",
   watch:"Xem kênh", close:"Đóng ✕",
   exp:[
-   ["Goda Media","9/2023 – 10/2026","Xử lý hình ảnh, video cho sản phẩm YouTube Mỹ."],
-   ["TNHH Chính Phát","6/2023 – 8/2023","Quay và dựng video về sản phẩm Vali du lịch."],
-   ["Box Studio","4/2022 – 10/2022","Chỉnh sửa video game cho đội tuyển thi đấu PUBG Mobile toàn quốc."],
-   ["Nhô Photo","9/2021 – 3/2022","Chỉnh sửa video, hình ảnh về du lịch, bất động sản."],
-   ["CLB Young Music","8/2021 – 12/2022","Chỉnh sửa video, hình ảnh về âm nhạc."],
-   ["Freelancer","2020 – nay","Hoạt động trong cộng đồng Designer – Editor."]
+   ["Goda Media","9/2023 – 10/2026"],
+   ["TNHH Chính Phát","6/2023 – 8/2023"],
+   ["Box Studio","4/2022 – 10/2022"],
+   ["Nhô Photo","9/2021 – 3/2022"],
+   ["CLB Young Music","8/2021 – 12/2022"],
+   ["Freelancer","2020 – nay"]
   ],
   ai:[
    ["Prompting & AI scripting","Dùng AI để viết script tự động hóa (JavaScript/ExtendScript) cho After Effects và Premiere Pro, rút ngắn thời gian cho các tác vụ lặp đi lặp lại."],
@@ -393,12 +397,12 @@ const L = {
   all:"All", social:"Social", motion:"Motion", aivideo:"AI Video", aivideoads:"AI Video ADS", aivideoadsNote:"AI-generated videos for paid advertising", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"For personal use only", shortdrama:"Short Drama", shortdramaNote:"For personal use only", empty:"Nothing in this category yet.",
   watch:"Visit channel", close:"Close ✕",
   exp:[
-   ["Goda Media","9/2023 – 10/2026","Image and video processing for US YouTube products."],
-   ["Chính Phát Co., Ltd.","6/2023 – 8/2023","Filmed and edited videos for travel suitcase products."],
-   ["Box Studio","4/2022 – 10/2022","Edited gameplay videos for a national PUBG Mobile esports team."],
-   ["Nhô Photo","9/2021 – 3/2022","Edited travel and real estate videos and photos."],
-   ["Young Music Club","8/2021 – 12/2022","Edited music videos and photos."],
-   ["Freelancer","2020 – present","Active in the designer and editor community."]
+   ["Goda Media","9/2023 – 10/2026"],
+   ["Chính Phát Co., Ltd.","6/2023 – 8/2023"],
+   ["Box Studio","4/2022 – 10/2022"],
+   ["Nhô Photo","9/2021 – 3/2022"],
+   ["Young Music Club","8/2021 – 12/2022"],
+   ["Freelancer","2020 – present"]
   ],
   ai:[
    ["Prompting & AI scripting","Using AI to write automation scripts (JavaScript/ExtendScript) for After Effects and Premiere Pro, cutting the time spent on repetitive tasks."],
@@ -407,4 +411,4 @@ const L = {
   ]
  }
 };
-const SKILLS=[["Adobe Premiere",90],["After Effects",82],["Photoshop",83],["Illustrator",79],["CapCut",69],["AI",69]];
+const SKILLS=[["Adobe Premiere",90],["After Effects",82],["Photoshop",83],["Illustrator",79],["CapCut",69],["AI",88]];
