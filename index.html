@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
-<script src="data.js?v=20261210e"></script>
+<script src="data.js?v=20261214"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <style>
 :root{
@@ -566,8 +566,8 @@ const X={
          ["Edit, motion & effects","Cut the rhythm, build motion graphics, kinetic type and transitions in Premiere Pro and After Effects."],
          ["Polish & deliver","Grade colour, mix sound and export in the right format for every platform. Repetitive steps are automated with AI tools I wrote myself."]]}
 };
-const ORDER=['social','motion','aivideo','youtube','mobile','shortdrama'];
-const PORTRAIT={social:1,mobile:1,shortdrama:1};
+const ORDER=['social','motion','aivideo','aivideoads','youtube','mobile','shortdrama'];
+const PORTRAIT={social:1,aivideoads:1,mobile:1,shortdrama:1};
 /* số thẻ hiện ở "Tất cả" = 1 hàng video dọc / 2 hàng video ngang, khớp với số cột của lưới (xem @media) */
 const cols=pt=>{const w=innerWidth;return pt?(w>1180?5:w>1000?4:w>560?3:2):(w>1000?3:w>560?2:1)};
 const LIMIT={get pt(){const c=cols(true);return c<=2?c*2:c},get ls(){return cols(false)*2}};

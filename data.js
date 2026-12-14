@@ -6,12 +6,40 @@ const DEFAULT_THEME = "cream";
 
 /* =====================================================================
    1) SẢN PHẨM / PROJECTS — chỉ cần sửa phần này
-   type:  "aivideo" | "social" | "motion" | "youtube" | "mobile" | "shortdrama"
+   type:  "aivideo" | "aivideoads" | "social" | "motion" | "youtube" | "mobile" | "shortdrama"
    file:  đường dẫn mp4/gif trong assets/media/   (social, motion, mobile)
    yt:    ID video YouTube (phần sau v=)           (youtube)
    thumb: ảnh đại diện (tuỳ chọn, nên có). (tỉ lệ khung hình tự nhận theo thumbnail)
    ===================================================================== */
 const PROJECTS = [
+  /* ---- AI VIDEO ADS (video tạo bằng AI phục vụ chạy quảng cáo) ---- */
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-01.mp4", thumb:"assets/media/ads-01.jpg",
+   title:{vi:"Bộ bảo hộ lao động chỉ vàng — KB 1", en:"Gold-stitched workwear suit — Ad 1"}, note:{vi:"AI Video Ads · 0:28", en:"AI Video Ads · 0:28"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-02.mp4", thumb:"assets/media/ads-02.jpg",
+   title:{vi:"Quần jeans nam Dark Indigo — KB 1", en:"Men's Dark Indigo jeans — Ad 1"}, note:{vi:"AI Video Ads · 0:27", en:"AI Video Ads · 0:27"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-03.mp4", thumb:"assets/media/ads-03.jpg",
+   title:{vi:"Quần jeans nữ Dusty Blue — KB 1", en:"Women's Dusty Blue jeans — Ad 1"}, note:{vi:"AI Video Ads · 0:28", en:"AI Video Ads · 0:28"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-04.mp4", thumb:"assets/media/ads-04.jpg",
+   title:{vi:"Thời trang trẻ em — Bộ thể thao đỏ", en:"Kids fashion — Red sporty set"}, note:{vi:"AI Video Ads · 0:39", en:"AI Video Ads · 0:39"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-05.mp4", thumb:"assets/media/ads-05.jpg",
+   title:{vi:"Thời trang trẻ em — Bộ pijama gấu", en:"Kids fashion — Bear pajama set"}, note:{vi:"AI Video Ads · 0:40", en:"AI Video Ads · 0:40"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-06.mp4", thumb:"assets/media/ads-06.jpg",
+   title:{vi:"Thời trang trẻ em — Bộ dạo phố nâu", en:"Kids fashion — Brown summer set"}, note:{vi:"AI Video Ads · 0:38", en:"AI Video Ads · 0:38"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-07.mp4", thumb:"assets/media/ads-07.jpg",
+   title:{vi:"Thời trang trẻ em — Bộ áo hồng quần phồng", en:"Kids fashion — Pink tee & bubble shorts"}, note:{vi:"AI Video Ads · 0:40", en:"AI Video Ads · 0:40"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-08.mp4", thumb:"assets/media/ads-08.jpg",
+   title:{vi:"Bộ bảo hộ lao động chỉ vàng — KB 2", en:"Gold-stitched workwear suit — Ad 2"}, note:{vi:"AI Video Ads · 0:31", en:"AI Video Ads · 0:31"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-09.mp4", thumb:"assets/media/ads-09.jpg",
+   title:{vi:"Bộ bảo hộ lao động chỉ vàng — KB 3", en:"Gold-stitched workwear suit — Ad 3"}, note:{vi:"AI Video Ads · 0:28", en:"AI Video Ads · 0:28"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-10.mp4", thumb:"assets/media/ads-10.jpg",
+   title:{vi:"Quần jeans nam Dark Indigo — KB 2", en:"Men's Dark Indigo jeans — Ad 2"}, note:{vi:"AI Video Ads · 0:27", en:"AI Video Ads · 0:27"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-11.mp4", thumb:"assets/media/ads-11.jpg",
+   title:{vi:"Quần jeans nam Dark Indigo — KB 3", en:"Men's Dark Indigo jeans — Ad 3"}, note:{vi:"AI Video Ads · 0:26", en:"AI Video Ads · 0:26"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-12.mp4", thumb:"assets/media/ads-12.jpg",
+   title:{vi:"Quần jeans nữ Dusty Blue — KB 2", en:"Women's Dusty Blue jeans — Ad 2"}, note:{vi:"AI Video Ads · 0:34", en:"AI Video Ads · 0:34"}},
+  {type:"aivideoads", auto:true, ratio:0.5625, file:"assets/media/ads-13.mp4", thumb:"assets/media/ads-13.jpg",
+   title:{vi:"Quần jeans nữ Dusty Blue — KB 3", en:"Women's Dusty Blue jeans — Ad 3"}, note:{vi:"AI Video Ads · 0:36", en:"AI Video Ads · 0:36"}},
+
   /* ---- AI VIDEO (auto:true = tự phát lặp khi cuộn tới) ---- */
   {type:"aivideo", auto:true, ratio:0.5625, file:"assets/media/indo-01.mp4", thumb:"assets/media/indo-01.jpg",
    title:{vi:"Tư vấn chuyên khoa 1-1 — Thẩm mỹ Indonesia", en:"1-on-1 specialist consultation — Indonesia clinic"}, note:{vi:"AI Video thẩm mỹ · 0:18", en:"Aesthetic clinic AI video · 0:18"}},
@@ -342,7 +370,7 @@ const L = {
   bio:"Editor/animator hoạt động từ 2020, có kinh nghiệm thực chiến trong các mảng esports, âm nhạc, bất động sản và YouTube quốc tế. Mình dùng thành thạo hệ phần mềm đồ họa cùng AI để làm ra những video sắc nét, mượt mà và đúng nhu cầu người xem.",
   navWork:"Sản phẩm", navChannels:"Kênh YouTube", navAi:"AI", navExp:"Kinh nghiệm", navSkill:"Kỹ năng", navContact:"Liên hệ",
   ctaWork:"Xem sản phẩm", ctaContact:"Liên hệ", contactTitle:"Cùng làm việc nhé", call:"Gọi điện",
-  all:"Tất cả", social:"Social", motion:"Motion", aivideo:"AI Video", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", shortdrama:"Short Drama", shortdramaNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", empty:"Chưa có sản phẩm nào trong mục này.",
+  all:"Tất cả", social:"Social", motion:"Motion", aivideo:"AI Video", aivideoads:"AI Video ADS", aivideoadsNote:"Video tạo bằng AI phục vụ chạy quảng cáo", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", shortdrama:"Short Drama", shortdramaNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", empty:"Chưa có sản phẩm nào trong mục này.",
   watch:"Xem kênh", close:"Đóng ✕",
   exp:[
    ["Goda Media","9/2023 – 10/2026","Xử lý hình ảnh, video cho sản phẩm YouTube Mỹ."],
@@ -362,7 +390,7 @@ const L = {
   bio:"Editor and animator working since 2020, with hands-on experience in esports, music, real estate and international YouTube. I use the full graphics software stack together with AI to make sharp, smooth videos that fit what the audience needs.",
   navWork:"Work", navChannels:"Channels", navAi:"AI", navExp:"Experience", navSkill:"Skills", navContact:"Contact",
   ctaWork:"View work", ctaContact:"Contact me", contactTitle:"Let’s work together", call:"Call",
-  all:"All", social:"Social", motion:"Motion", aivideo:"AI Video", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"For personal use only", shortdrama:"Short Drama", shortdramaNote:"For personal use only", empty:"Nothing in this category yet.",
+  all:"All", social:"Social", motion:"Motion", aivideo:"AI Video", aivideoads:"AI Video ADS", aivideoadsNote:"AI-generated videos for paid advertising", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"For personal use only", shortdrama:"Short Drama", shortdramaNote:"For personal use only", empty:"Nothing in this category yet.",
   watch:"Visit channel", close:"Close ✕",
   exp:[
    ["Goda Media","9/2023 – 10/2026","Image and video processing for US YouTube products."],
