@@ -377,6 +377,7 @@ const L = {
   all:"Tất cả", social:"Social", motion:"Motion", aivideo:"AI Video", aivideoads:"AI Video ADS", aivideoadsNote:"Video tạo bằng AI phục vụ chạy quảng cáo", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", shortdrama:"Short Drama", shortdramaNote:"Sản phẩm chỉ dùng cho mục đích cá nhân", empty:"Chưa có sản phẩm nào trong mục này.",
   watch:"Xem kênh", close:"Đóng ✕",
   exp:[
+   ["TNHH Giải pháp Truyền thông DTH","10/2026 – 12/2026"],
    ["Goda Media","9/2023 – 10/2026"],
    ["TNHH Chính Phát","6/2023 – 8/2023"],
    ["Box Studio","4/2022 – 10/2022"],
@@ -397,6 +398,7 @@ const L = {
   all:"All", social:"Social", motion:"Motion", aivideo:"AI Video", aivideoads:"AI Video ADS", aivideoadsNote:"AI-generated videos for paid advertising", youtube:"YouTube", mobile:"Mobile App x Claude", mobileNote:"For personal use only", shortdrama:"Short Drama", shortdramaNote:"For personal use only", empty:"Nothing in this category yet.",
   watch:"Visit channel", close:"Close ✕",
   exp:[
+   ["DTH Media Solutions Co., Ltd.","10/2026 – 12/2026"],
    ["Goda Media","9/2023 – 10/2026"],
    ["Chính Phát Co., Ltd.","6/2023 – 8/2023"],
    ["Box Studio","4/2022 – 10/2022"],
